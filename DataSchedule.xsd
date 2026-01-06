@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSchedule" targetNamespace="http://tempuri.org/DataSchedule.xsd" xmlns:mstns="http://tempuri.org/DataSchedule.xsd" xmlns="http://tempuri.org/DataSchedule.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSchedule" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DataSchedule" msprop:Generator_UserDSName="DataSchedule">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="scheduletable" msprop:Generator_TableClassName="scheduletableDataTable" msprop:Generator_TableVarName="tablescheduletable" msprop:Generator_TablePropName="scheduletable" msprop:Generator_RowDeletingName="scheduletableRowDeleting" msprop:Generator_RowChangingName="scheduletableRowChanging" msprop:Generator_RowEvHandlerName="scheduletableRowChangeEventHandler" msprop:Generator_RowDeletedName="scheduletableRowDeleted" msprop:Generator_UserTableName="scheduletable" msprop:Generator_RowChangedName="scheduletableRowChanged" msprop:Generator_RowEvArgName="scheduletableRowChangeEvent" msprop:Generator_RowClassName="scheduletableRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Adviser" msprop:Generator_ColumnVarNameInTable="columnAdviser" msprop:Generator_ColumnPropNameInRow="Adviser" msprop:Generator_ColumnPropNameInTable="AdviserColumn" msprop:Generator_UserColumnName="Adviser" type="xs:string" minOccurs="0" />
+              <xs:element name="Grade_level" msprop:Generator_ColumnVarNameInTable="columnGrade_level" msprop:Generator_ColumnPropNameInRow="Grade_level" msprop:Generator_ColumnPropNameInTable="Grade_levelColumn" msprop:Generator_UserColumnName="Grade_level" type="xs:string" minOccurs="0" />
+              <xs:element name="Section" msprop:Generator_ColumnVarNameInTable="columnSection" msprop:Generator_ColumnPropNameInRow="Section" msprop:Generator_ColumnPropNameInTable="SectionColumn" msprop:Generator_UserColumnName="Section" type="xs:string" minOccurs="0" />
+              <xs:element name="Class_day" msprop:Generator_ColumnVarNameInTable="columnClass_day" msprop:Generator_ColumnPropNameInRow="Class_day" msprop:Generator_ColumnPropNameInTable="Class_dayColumn" msprop:Generator_UserColumnName="Class_day" type="xs:string" minOccurs="0" />
+              <xs:element name="Subject" msprop:Generator_ColumnVarNameInTable="columnSubject" msprop:Generator_ColumnPropNameInRow="Subject" msprop:Generator_ColumnPropNameInTable="SubjectColumn" msprop:Generator_UserColumnName="Subject" type="xs:string" minOccurs="0" />
+              <xs:element name="Time" msprop:Generator_ColumnVarNameInTable="columnTime" msprop:Generator_ColumnPropNameInRow="Time" msprop:Generator_ColumnPropNameInTable="TimeColumn" msprop:Generator_UserColumnName="Time" type="xs:string" minOccurs="0" />
+              <xs:element name="Teacher" msprop:Generator_ColumnVarNameInTable="columnTeacher" msprop:Generator_ColumnPropNameInRow="Teacher" msprop:Generator_ColumnPropNameInTable="TeacherColumn" msprop:Generator_UserColumnName="Teacher" type="xs:string" minOccurs="0" />
+              <xs:element name="Academic" msprop:Generator_ColumnVarNameInTable="columnAcademic" msprop:Generator_ColumnPropNameInRow="Academic" msprop:Generator_ColumnPropNameInTable="AcademicColumn" msprop:Generator_UserColumnName="Academic" type="xs:string" minOccurs="0" />
+              <xs:element name="isBreak" msprop:Generator_ColumnVarNameInTable="columnisBreak" msprop:Generator_ColumnPropNameInRow="isBreak" msprop:Generator_ColumnPropNameInTable="isBreakColumn" msprop:Generator_UserColumnName="isBreak" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

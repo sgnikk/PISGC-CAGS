@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSetmasterlist" targetNamespace="http://tempuri.org/DataSetmasterlist.xsd" xmlns:mstns="http://tempuri.org/DataSetmasterlist.xsd" xmlns="http://tempuri.org/DataSetmasterlist.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSetmasterlist" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DataSetmasterlist" msprop:Generator_UserDSName="DataSetmasterlist">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="masterlisttbl" msprop:Generator_TableClassName="masterlisttblDataTable" msprop:Generator_TableVarName="tablemasterlisttbl" msprop:Generator_TablePropName="masterlisttbl" msprop:Generator_RowDeletingName="masterlisttblRowDeleting" msprop:Generator_RowChangingName="masterlisttblRowChanging" msprop:Generator_RowEvHandlerName="masterlisttblRowChangeEventHandler" msprop:Generator_RowDeletedName="masterlisttblRowDeleted" msprop:Generator_UserTableName="masterlisttbl" msprop:Generator_RowChangedName="masterlisttblRowChanged" msprop:Generator_RowEvArgName="masterlisttblRowChangeEvent" msprop:Generator_RowClassName="masterlisttblRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Adviser" msprop:Generator_ColumnVarNameInTable="columnAdviser" msprop:Generator_ColumnPropNameInRow="Adviser" msprop:Generator_ColumnPropNameInTable="AdviserColumn" msprop:Generator_UserColumnName="Adviser" type="xs:string" minOccurs="0" />
+              <xs:element name="Grade_Level" msprop:Generator_ColumnVarNameInTable="columnGrade_Level" msprop:Generator_ColumnPropNameInRow="Grade_Level" msprop:Generator_ColumnPropNameInTable="Grade_LevelColumn" msprop:Generator_UserColumnName="Grade_Level" type="xs:string" minOccurs="0" />
+              <xs:element name="Section" msprop:Generator_ColumnVarNameInTable="columnSection" msprop:Generator_ColumnPropNameInRow="Section" msprop:Generator_ColumnPropNameInTable="SectionColumn" msprop:Generator_UserColumnName="Section" type="xs:string" minOccurs="0" />
+              <xs:element name="Student_number" msprop:Generator_ColumnVarNameInTable="columnStudent_number" msprop:Generator_ColumnPropNameInRow="Student_number" msprop:Generator_ColumnPropNameInTable="Student_numberColumn" msprop:Generator_UserColumnName="Student_number" type="xs:string" minOccurs="0" />
+              <xs:element name="Student_Name" msprop:Generator_ColumnVarNameInTable="columnStudent_Name" msprop:Generator_ColumnPropNameInRow="Student_Name" msprop:Generator_ColumnPropNameInTable="Student_NameColumn" msprop:Generator_UserColumnName="Student_Name" type="xs:string" minOccurs="0" />
+              <xs:element name="Academic" msprop:Generator_ColumnVarNameInTable="columnAcademic" msprop:Generator_ColumnPropNameInRow="Academic" msprop:Generator_ColumnPropNameInTable="AcademicColumn" msprop:Generator_UserColumnName="Academic" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

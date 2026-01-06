@@ -1,0 +1,1199 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="packages\Microsoft.SqlServer.Types.160.1000.6\build\net462\Microsoft.SqlServer.Types.props" Condition="Exists('packages\Microsoft.SqlServer.Types.160.1000.6\build\net462\Microsoft.SqlServer.Types.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{93D3EFD6-C576-493F-82FC-ECAEBE6E4402}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>PISGC_CAGS.My.MyApplication</StartupObject>
+    <RootNamespace>PISGC_CAGS</RootNamespace>
+    <AssemblyName>PISGC-CAGS</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>WindowsForms</MyType>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <AutoGenerateBindingRedirects>false</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>PISGC-CAGS.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <UseVSHostingProcess>true</UseVSHostingProcess>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>PISGC-CAGS.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>My Project\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Aqua, Version=5.4.0.0, Culture=neutral, PublicKeyToken=82d6c51b67e8b655, processorArchitecture=MSIL">
+      <HintPath>packages\aqua-core.5.4.2\lib\netstandard2.0\Aqua.dll</HintPath>
+    </Reference>
+    <Reference Include="Aqua.Newtonsoft.Json, Version=5.4.0.0, Culture=neutral, PublicKeyToken=82d6c51b67e8b655, processorArchitecture=MSIL">
+      <HintPath>packages\aqua-core-newtonsoft-json.5.4.2\lib\netstandard2.0\Aqua.Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="BouncyCastle.Cryptography, Version=2.0.0.0, Culture=neutral, PublicKeyToken=072edcf4a5328938, processorArchitecture=MSIL">
+      <HintPath>packages\BouncyCastle.Cryptography.2.5.1\lib\net461\BouncyCastle.Cryptography.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="DPCtlUruNet, Version=1.0.0.1, Culture=neutral, PublicKeyToken=7f32ef930fec5e5f, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\Program Files\DigitalPersona\U.are.U SDK\Windows\Lib\DotNET\DPCtlUruNet.dll</HintPath>
+    </Reference>
+    <Reference Include="DPCtlXUru, Version=1.0.0.1, Culture=neutral, PublicKeyToken=7f32ef930fec5e5f, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\Program Files\DigitalPersona\U.are.U SDK\Windows\Lib\DotNET\DPCtlXUru.dll</HintPath>
+    </Reference>
+    <Reference Include="DPUruNet, Version=1.0.0.1, Culture=neutral, PublicKeyToken=7f32ef930fec5e5f, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\Program Files\DigitalPersona\U.are.U SDK\Windows\Lib\DotNET\DPUruNet.dll</HintPath>
+    </Reference>
+    <Reference Include="DPXUru, Version=1.0.0.1, Culture=neutral, PublicKeyToken=7f32ef930fec5e5f, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\Program Files\DigitalPersona\U.are.U SDK\Windows\Lib\DotNET\DPXUru.dll</HintPath>
+    </Reference>
+    <Reference Include="Google.Protobuf, Version=3.30.2.0, Culture=neutral, PublicKeyToken=a7d26565bac4d604, processorArchitecture=MSIL">
+      <HintPath>packages\Google.Protobuf.3.30.2\lib\net45\Google.Protobuf.dll</HintPath>
+    </Reference>
+    <Reference Include="Guna.UI2, Version=2.0.4.7, Culture=neutral, PublicKeyToken=8b9d14aa5142e261, processorArchitecture=MSIL">
+      <HintPath>packages\Guna.UI2.WinForms.2.0.4.7\lib\net472\Guna.UI2.dll</HintPath>
+    </Reference>
+    <Reference Include="K4os.Compression.LZ4, Version=1.3.8.0, Culture=neutral, PublicKeyToken=2186fa9121ef231d, processorArchitecture=MSIL">
+      <HintPath>packages\K4os.Compression.LZ4.1.3.8\lib\net462\K4os.Compression.LZ4.dll</HintPath>
+    </Reference>
+    <Reference Include="K4os.Compression.LZ4.Streams, Version=1.3.8.0, Culture=neutral, PublicKeyToken=2186fa9121ef231d, processorArchitecture=MSIL">
+      <HintPath>packages\K4os.Compression.LZ4.Streams.1.3.8\lib\net462\K4os.Compression.LZ4.Streams.dll</HintPath>
+    </Reference>
+    <Reference Include="K4os.Hash.xxHash, Version=1.0.8.0, Culture=neutral, PublicKeyToken=32cd54395057cec3, processorArchitecture=MSIL">
+      <HintPath>packages\K4os.Hash.xxHash.1.0.8\lib\net462\K4os.Hash.xxHash.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces, Version=9.0.0.4, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Bcl.AsyncInterfaces.9.0.4\lib\net462\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Office.Interop.Excel.15.0.4795.1001\lib\net20\Microsoft.Office.Interop.Excel.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.DataVisualization, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.DataVisualization.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Design, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.Design.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.ProcessingObjectModel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.ProcessingObjectModel.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SqlServer.Types, Version=16.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.SqlServer.Types.160.1000.6\lib\net462\Microsoft.SqlServer.Types.dll</HintPath>
+    </Reference>
+    <Reference Include="MySql.Data, Version=9.2.0.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL">
+      <HintPath>packages\MySql.Data.9.2.0\lib\net462\MySql.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>packages\Newtonsoft.Json.13.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Remote.Linq, Version=7.2.0.0, Culture=neutral, PublicKeyToken=82d6c51b67e8b655, processorArchitecture=MSIL">
+      <HintPath>packages\Remote.Linq.7.2.2\lib\netstandard2.0\Remote.Linq.dll</HintPath>
+    </Reference>
+    <Reference Include="Remote.Linq.Newtonsoft.Json, Version=7.2.0.0, Culture=neutral, PublicKeyToken=82d6c51b67e8b655, processorArchitecture=MSIL">
+      <HintPath>packages\Remote.Linq.Newtonsoft.Json.7.2.2\lib\netstandard2.0\Remote.Linq.Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.5.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Buffers.4.6.1\lib\net462\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.Annotations, Version=4.2.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.ComponentModel.Annotations.5.0.0\lib\net461\System.ComponentModel.Annotations.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.Composition" />
+    <Reference Include="System.ComponentModel.Composition.Registration" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Configuration.ConfigurationManager, Version=9.0.0.4, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Configuration.ConfigurationManager.9.0.4\lib\net462\System.Configuration.ConfigurationManager.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Diagnostics.DiagnosticSource, Version=9.0.0.4, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Diagnostics.DiagnosticSource.9.0.4\lib\net462\System.Diagnostics.DiagnosticSource.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.IO.Pipelines, Version=9.0.0.4, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.IO.Pipelines.9.0.4\lib\net462\System.IO.Pipelines.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Management" />
+    <Reference Include="System.Memory, Version=4.0.5.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Memory.4.6.3\lib\net462\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.6.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Numerics.Vectors.4.6.1\lib\net462\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=6.0.3.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Runtime.CompilerServices.Unsafe.6.1.2\lib\net462\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.4.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Threading.Tasks.Extensions.4.6.3\lib\net462\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="ZstdSharp, Version=0.8.5.0, Culture=neutral, PublicKeyToken=8d151af33a4ad5cf, processorArchitecture=MSIL">
+      <HintPath>packages\ZstdSharp.Port.0.8.5\lib\net462\ZstdSharp.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="System.Threading.Tasks" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="advisorypreschoolsumarry.Designer.vb">
+      <DependentUpon>advisorypreschoolsumarry.vb</DependentUpon>
+    </Compile>
+    <Compile Include="advisorypreschoolsumarry.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ApplicationEvents.vb" />
+    <Compile Include="AttendanceViewer.Designer.vb">
+      <DependentUpon>AttendanceViewer.vb</DependentUpon>
+    </Compile>
+    <Compile Include="AttendanceViewer.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AuditPage.Designer.vb">
+      <DependentUpon>AuditPage.vb</DependentUpon>
+    </Compile>
+    <Compile Include="AuditPage.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DataSchedule.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSchedule.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DefaultUserForm.Designer.vb">
+      <DependentUpon>DefaultUserForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="DefaultUserForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="finalizedenrollstudent.Designer.vb">
+      <DependentUpon>finalizedenrollstudent.vb</DependentUpon>
+    </Compile>
+    <Compile Include="finalizedenrollstudent.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainForms\archivepanel.Designer.vb">
+      <DependentUpon>archivepanel.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MainForms\archivepanel.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainForms\BreaktimeForm.Designer.vb">
+      <DependentUpon>BreaktimeForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MainForms\BreaktimeForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modules\OtherFunction.vb" />
+    <Compile Include="Report\attendancesummary.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>attendancesummary.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Modules\GlobalMessageFilter.vb" />
+    <Compile Include="MaintenanceForm\dropform.Designer.vb">
+      <DependentUpon>dropform.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MaintenanceForm\dropform.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MaintenanceForm\pendingDrop.Designer.vb">
+      <DependentUpon>pendingDrop.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MaintenanceForm\pendingDrop.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\DataSetattendancesummary.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetattendancesummary.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Report\DataSetattendancesummary.vb">
+      <DependentUpon>DataSetattendancesummary.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Report\DataSetpastrecord.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetpastrecord.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Report\DataSetpastrecord.vb">
+      <DependentUpon>DataSetpastrecord.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Report\DataSetpreschoolgrade.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetpreschoolgrade.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Report\DataSetpreschoolgrade.vb">
+      <DependentUpon>DataSetpreschoolgrade.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Report\DataSetReportGrade.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetReportGrade.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Report\DataSetReportGrade.vb">
+      <DependentUpon>DataSetReportGrade.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Report\pastrecord.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>pastrecord.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\preschoolgradereport.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>preschoolgradereport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\stdschedreport.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>stdschedreport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="MainForms\stdschedviewer.Designer.vb">
+      <DependentUpon>stdschedviewer.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MainForms\stdschedviewer.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\DataSetstdsched.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetstdsched.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Report\DataSetstdsched.vb">
+      <DependentUpon>DataSetstdsched.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Modules\SessionManager.Designer.vb">
+      <DependentUpon>SessionManager.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Modules\SessionManager.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ServerSettings.Designer.vb">
+      <DependentUpon>ServerSettings.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ServerSettings.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StudentInfoForm.Designer.vb">
+      <DependentUpon>StudentInfoForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="StudentInfoForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Viewer Form\pastrecordviewer.Designer.vb">
+      <DependentUpon>pastrecordviewer.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Viewer Form\pastrecordviewer.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Viewer Form\preschoolgradeviewer.Designer.vb">
+      <DependentUpon>preschoolgradeviewer.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Viewer Form\preschoolgradeviewer.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Viewer Form\scheduleviewer.Designer.vb">
+      <DependentUpon>scheduleviewer.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Viewer Form\scheduleviewer.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ViewListOfSchedules.Designer.vb">
+      <DependentUpon>ViewListOfSchedules.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ViewListOfSchedules.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainForms\preschoolgradeform.Designer.vb">
+      <DependentUpon>preschoolgradeform.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MainForms\preschoolgradeform.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainForms\usermanagementpanelvb.Designer.vb">
+      <DependentUpon>usermanagementpanelvb.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MainForms\usermanagementpanelvb.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MaintenanceForm\PreschoolLearning.Designer.vb">
+      <DependentUpon>PreschoolLearning.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MaintenanceForm\PreschoolLearning.vb" />
+    <Compile Include="MaintenanceForm\preschoolschedule.Designer.vb">
+      <DependentUpon>preschoolschedule.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MaintenanceForm\preschoolschedule.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\DataSetmasterlist.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetmasterlist.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Report\DataSetsched.vb">
+      <DependentUpon>DataSetsched.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Report\gradereportcard.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>gradereportcard.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\schedulereport.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>schedulereport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\DataSetsched.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetsched.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Viewer Form\gradereportviewer.Designer.vb">
+      <DependentUpon>gradereportviewer.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Viewer Form\gradereportviewer.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Viewer Form\masterlistviewer.Designer.vb">
+      <DependentUpon>masterlistviewer.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Viewer Form\masterlistviewer.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\masterlistreport.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>masterlistreport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PreschoolGrade\teacherpreschoolgrade.Designer.vb">
+      <DependentUpon>teacherpreschoolgrade.vb</DependentUpon>
+    </Compile>
+    <Compile Include="PreschoolGrade\teacherpreschoolgrade.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="zginagawa ko ngayon\assigningsection.Designer.vb">
+      <DependentUpon>assigningsection.vb</DependentUpon>
+    </Compile>
+    <Compile Include="zginagawa ko ngayon\assigningsection.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="zginagawa ko ngayon\assignstudentcheckbox.Designer.vb">
+      <DependentUpon>assignstudentcheckbox.vb</DependentUpon>
+    </Compile>
+    <Compile Include="zginagawa ko ngayon\assignstudentcheckbox.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="zginagawa ko ngayon\adminattendanceview.Designer.vb">
+      <DependentUpon>adminattendanceview.vb</DependentUpon>
+    </Compile>
+    <Compile Include="zginagawa ko ngayon\adminattendanceview.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="zginagawa ko ngayon\adminviewgrade.Designer.vb">
+      <DependentUpon>adminviewgrade.vb</DependentUpon>
+    </Compile>
+    <Compile Include="zginagawa ko ngayon\adminviewgrade.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="TeachersPageandForms\advisorysummary.Designer.vb">
+      <DependentUpon>advisorysummary.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TeachersPageandForms\advisorysummary.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ClassScheduleViewer.Designer.vb">
+      <DependentUpon>ClassScheduleViewer.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ClassScheduleViewer.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubjectGradingPage.Designer.vb">
+      <DependentUpon>SubjectGradingPage.vb</DependentUpon>
+    </Compile>
+    <Compile Include="SubjectGradingPage.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TeachersPageandForms\attendancelog.Designer.vb">
+      <DependentUpon>attendancelog.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TeachersPageandForms\attendancelog.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UtilitiesForms\logInForm.Designer.vb">
+      <DependentUpon>logInForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="UtilitiesForms\logInForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainForms\usermpanel.Designer.vb">
+      <DependentUpon>usermpanel.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MainForms\usermpanel.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Microsoft\Office.vb" />
+    <Compile Include="Modules\FPReaderModule.vb" />
+    <Compile Include="Modules\GlobalFunction.vb" />
+    <Compile Include="Modules\ValidationsModule.vb" />
+    <Compile Include="MaintenanceForm\academicform.Designer.vb">
+      <DependentUpon>academicform.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MaintenanceForm\academicform.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Panels\recordattendanceform.Designer.vb">
+      <DependentUpon>recordattendanceform.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Panels\recordattendanceform.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Panels\RegisteredStudent.Designer.vb">
+      <DependentUpon>RegisteredStudent.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Panels\RegisteredStudent.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TeachersPageandForms\elementaryassessment.Designer.vb">
+      <DependentUpon>elementaryassessment.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TeachersPageandForms\elementaryassessment.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainForms\Form1.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainForms\Form1.Designer.vb">
+      <DependentUpon>Form1.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="MaintenanceForm\gradelvlform.Designer.vb">
+      <DependentUpon>gradelvlform.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MaintenanceForm\gradelvlform.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainForms\maintenancepanel.Designer.vb">
+      <DependentUpon>maintenancepanel.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MainForms\maintenancepanel.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MaintenanceForm\maintenancesched.Designer.vb">
+      <DependentUpon>maintenancesched.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MaintenanceForm\maintenancesched.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MaintenanceForm\preschoolassessementform.Designer.vb">
+      <DependentUpon>preschoolassessementform.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MaintenanceForm\preschoolassessementform.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MaintenanceForm\quarterform.Designer.vb">
+      <DependentUpon>quarterform.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MaintenanceForm\quarterform.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Panels\reportpanel.Designer.vb">
+      <DependentUpon>reportpanel.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Panels\reportpanel.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Panels\schedulepanel.Designer.vb">
+      <DependentUpon>schedulepanel.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Panels\schedulepanel.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MaintenanceForm\schoolyear.Designer.vb">
+      <DependentUpon>schoolyear.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MaintenanceForm\schoolyear.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MaintenanceForm\sectionform.Designer.vb">
+      <DependentUpon>sectionform.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MaintenanceForm\sectionform.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="zginagawa ko ngayon\stdattendancepanel.Designer.vb">
+      <DependentUpon>stdattendancepanel.vb</DependentUpon>
+    </Compile>
+    <Compile Include="zginagawa ko ngayon\stdattendancepanel.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Panels\stdgradepanel.Designer.vb">
+      <DependentUpon>stdgradepanel.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Panels\stdgradepanel.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Panels\stdtlistpanel.Designer.vb">
+      <DependentUpon>stdtlistpanel.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Panels\stdtlistpanel.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="zginagawa ko ngayon\studentgradepanel.Designer.vb">
+      <DependentUpon>studentgradepanel.vb</DependentUpon>
+    </Compile>
+    <Compile Include="zginagawa ko ngayon\studentgradepanel.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UtilitiesForms\studentregistration.Designer.vb">
+      <DependentUpon>studentregistration.vb</DependentUpon>
+    </Compile>
+    <Compile Include="UtilitiesForms\studentregistration.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MaintenanceForm\subjectform.Designer.vb">
+      <DependentUpon>subjectform.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MaintenanceForm\subjectform.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MaintenanceForm\teacherform.Designer.vb">
+      <DependentUpon>teacherform.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MaintenanceForm\teacherform.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StdAttdnceSummary.Designer.vb">
+      <DependentUpon>StdAttdnceSummary.vb</DependentUpon>
+    </Compile>
+    <Compile Include="StdAttdnceSummary.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SubjectAttendancePage.Designer.vb">
+      <DependentUpon>SubjectAttendancePage.vb</DependentUpon>
+    </Compile>
+    <Compile Include="SubjectAttendancePage.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TeachersPageandForms\teacherdashoard.Designer.vb">
+      <DependentUpon>teacherdashoard.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TeachersPageandForms\teacherdashoard.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TeachersPageandForms\teacherpanelassessment.Designer.vb">
+      <DependentUpon>teacherpanelassessment.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TeachersPageandForms\teacherpanelassessment.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TeachersPageandForms\teacherpanelgrade.Designer.vb">
+      <DependentUpon>teacherpanelgrade.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TeachersPageandForms\teacherpanelgrade.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TeachersPageandForms\teacherpanelsched.Designer.vb">
+      <DependentUpon>teacherpanelsched.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TeachersPageandForms\teacherpanelsched.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TeachersPageandForms\teacherpanelstdattendance.Designer.vb">
+      <DependentUpon>teacherpanelstdattendance.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TeachersPageandForms\teacherpanelstdattendance.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TeachersPageandForms\teacherpanelstdlist.Designer.vb">
+      <DependentUpon>teacherpanelstdlist.vb</DependentUpon>
+    </Compile>
+    <Compile Include="TeachersPageandForms\teacherpanelstdlist.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Panels\toolspanel.Designer.vb">
+      <DependentUpon>toolspanel.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Panels\toolspanel.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modules\SqlConnectionModule.vb" />
+    <Compile Include="SubjEnrollmenfForm.Designer.vb">
+      <DependentUpon>SubjEnrollmenfForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="SubjEnrollmenfForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StdListOfSubjForm.Designer.vb">
+      <DependentUpon>StdListOfSubjForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="StdListOfSubjForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="advisorypreschoolsumarry.resx">
+      <DependentUpon>advisorypreschoolsumarry.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AttendanceViewer.resx">
+      <DependentUpon>AttendanceViewer.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AuditPage.resx">
+      <DependentUpon>AuditPage.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DefaultUserForm.resx">
+      <DependentUpon>DefaultUserForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="finalizedenrollstudent.resx">
+      <DependentUpon>finalizedenrollstudent.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainForms\archivepanel.resx">
+      <DependentUpon>archivepanel.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainForms\BreaktimeForm.resx">
+      <DependentUpon>BreaktimeForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\attendancesummary.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>attendancesummary.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainForms\preschoolgradeform.resx">
+      <DependentUpon>preschoolgradeform.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MaintenanceForm\dropform.resx">
+      <DependentUpon>dropform.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MaintenanceForm\pendingDrop.resx">
+      <DependentUpon>pendingDrop.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\pastrecord.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>pastrecord.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\preschoolgradereport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>preschoolgradereport.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\stdschedreport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>stdschedreport.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainForms\stdschedviewer.resx">
+      <DependentUpon>stdschedviewer.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainForms\usermanagementpanelvb.resx">
+      <DependentUpon>usermanagementpanelvb.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MaintenanceForm\PreschoolLearning.resx">
+      <DependentUpon>PreschoolLearning.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MaintenanceForm\preschoolschedule.resx">
+      <DependentUpon>preschoolschedule.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\gradereportcard.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>gradereportcard.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\schedulereport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>schedulereport.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ServerSettings.resx">
+      <DependentUpon>ServerSettings.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StudentInfoForm.resx">
+      <DependentUpon>StudentInfoForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Viewer Form\gradereportviewer.resx">
+      <DependentUpon>gradereportviewer.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Viewer Form\masterlistviewer.resx">
+      <DependentUpon>masterlistviewer.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Viewer Form\pastrecordviewer.resx">
+      <DependentUpon>pastrecordviewer.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Viewer Form\preschoolgradeviewer.resx">
+      <DependentUpon>preschoolgradeviewer.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\masterlistreport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>masterlistreport.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PreschoolGrade\teacherpreschoolgrade.resx">
+      <DependentUpon>teacherpreschoolgrade.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Viewer Form\scheduleviewer.resx">
+      <DependentUpon>scheduleviewer.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ViewListOfSchedules.resx">
+      <DependentUpon>ViewListOfSchedules.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="zginagawa ko ngayon\assigningsection.resx">
+      <DependentUpon>assigningsection.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="zginagawa ko ngayon\assignstudentcheckbox.resx">
+      <DependentUpon>assignstudentcheckbox.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="zginagawa ko ngayon\adminattendanceview.resx">
+      <DependentUpon>adminattendanceview.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="zginagawa ko ngayon\adminviewgrade.resx">
+      <DependentUpon>adminviewgrade.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TeachersPageandForms\advisorysummary.resx">
+      <DependentUpon>advisorysummary.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ClassScheduleViewer.resx">
+      <DependentUpon>ClassScheduleViewer.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubjectGradingPage.resx">
+      <DependentUpon>SubjectGradingPage.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TeachersPageandForms\attendancelog.resx">
+      <DependentUpon>attendancelog.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UtilitiesForms\logInForm.resx">
+      <DependentUpon>logInForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MaintenanceForm\academicform.resx">
+      <DependentUpon>academicform.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainForms\usermpanel.resx">
+      <DependentUpon>usermpanel.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Panels\recordattendanceform.resx">
+      <DependentUpon>recordattendanceform.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Panels\RegisteredStudent.resx">
+      <DependentUpon>RegisteredStudent.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TeachersPageandForms\elementaryassessment.resx">
+      <DependentUpon>elementaryassessment.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainForms\Form1.resx">
+      <DependentUpon>Form1.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MaintenanceForm\gradelvlform.resx">
+      <DependentUpon>gradelvlform.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainForms\maintenancepanel.resx">
+      <DependentUpon>maintenancepanel.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MaintenanceForm\maintenancesched.resx">
+      <DependentUpon>maintenancesched.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MaintenanceForm\preschoolassessementform.resx">
+      <DependentUpon>preschoolassessementform.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MaintenanceForm\quarterform.resx">
+      <DependentUpon>quarterform.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Panels\reportpanel.resx">
+      <DependentUpon>reportpanel.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Panels\schedulepanel.resx">
+      <DependentUpon>schedulepanel.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MaintenanceForm\schoolyear.resx">
+      <DependentUpon>schoolyear.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MaintenanceForm\sectionform.resx">
+      <DependentUpon>sectionform.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="zginagawa ko ngayon\stdattendancepanel.resx">
+      <DependentUpon>stdattendancepanel.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Panels\stdgradepanel.resx">
+      <DependentUpon>stdgradepanel.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Panels\stdtlistpanel.resx">
+      <DependentUpon>stdtlistpanel.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="zginagawa ko ngayon\studentgradepanel.resx">
+      <DependentUpon>studentgradepanel.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UtilitiesForms\studentregistration.resx">
+      <DependentUpon>studentregistration.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MaintenanceForm\subjectform.resx">
+      <DependentUpon>subjectform.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MaintenanceForm\teacherform.resx">
+      <DependentUpon>teacherform.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StdAttdnceSummary.resx">
+      <DependentUpon>StdAttdnceSummary.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubjectAttendancePage.resx">
+      <DependentUpon>SubjectAttendancePage.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TeachersPageandForms\teacherdashoard.resx">
+      <DependentUpon>teacherdashoard.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TeachersPageandForms\teacherpanelassessment.resx">
+      <DependentUpon>teacherpanelassessment.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TeachersPageandForms\teacherpanelgrade.resx">
+      <DependentUpon>teacherpanelgrade.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TeachersPageandForms\teacherpanelsched.resx">
+      <DependentUpon>teacherpanelsched.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TeachersPageandForms\teacherpanelstdattendance.resx">
+      <DependentUpon>teacherpanelstdattendance.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TeachersPageandForms\teacherpanelstdlist.resx">
+      <DependentUpon>teacherpanelstdlist.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Panels\toolspanel.resx">
+      <DependentUpon>toolspanel.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SubjEnrollmenfForm.resx">
+      <DependentUpon>SubjEnrollmenfForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StdListOfSubjForm.resx">
+      <DependentUpon>StdListOfSubjForm.vb</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="DataSchedule.xsc">
+      <DependentUpon>DataSchedule.xsd</DependentUpon>
+    </None>
+    <None Include="DataSchedule.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSchedule.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="DataSchedule.xss">
+      <DependentUpon>DataSchedule.xsd</DependentUpon>
+    </None>
+    <None Include="My Project\app.manifest" />
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="App.config" />
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Report\DataSetattendancesummary.xsc">
+      <DependentUpon>DataSetattendancesummary.xsd</DependentUpon>
+    </None>
+    <None Include="Report\DataSetattendancesummary.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetattendancesummary.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="Report\DataSetattendancesummary.xss">
+      <DependentUpon>DataSetattendancesummary.xsd</DependentUpon>
+    </None>
+    <None Include="Report\DataSetmasterlist.xsc">
+      <DependentUpon>DataSetmasterlist.xsd</DependentUpon>
+    </None>
+    <None Include="Report\DataSetmasterlist.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetmasterlist.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="Report\DataSetmasterlist.xss">
+      <DependentUpon>DataSetmasterlist.xsd</DependentUpon>
+    </None>
+    <None Include="Report\DataSetpastrecord.xsc">
+      <DependentUpon>DataSetpastrecord.xsd</DependentUpon>
+    </None>
+    <None Include="Report\DataSetpastrecord.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetpastrecord.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="Report\DataSetpastrecord.xss">
+      <DependentUpon>DataSetpastrecord.xsd</DependentUpon>
+    </None>
+    <None Include="Report\DataSetpreschoolgrade.xsc">
+      <DependentUpon>DataSetpreschoolgrade.xsd</DependentUpon>
+    </None>
+    <None Include="Report\DataSetpreschoolgrade.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetpreschoolgrade.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="Report\DataSetpreschoolgrade.xss">
+      <DependentUpon>DataSetpreschoolgrade.xsd</DependentUpon>
+    </None>
+    <None Include="Report\DataSetReportGrade.xsc">
+      <DependentUpon>DataSetReportGrade.xsd</DependentUpon>
+    </None>
+    <None Include="Report\DataSetReportGrade.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetReportGrade.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="Report\DataSetReportGrade.xss">
+      <DependentUpon>DataSetReportGrade.xsd</DependentUpon>
+    </None>
+    <None Include="Report\DataSetsched.xsc">
+      <DependentUpon>DataSetsched.xsd</DependentUpon>
+    </None>
+    <None Include="Report\DataSetsched.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetsched.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="Report\DataSetsched.xss">
+      <DependentUpon>DataSetsched.xsd</DependentUpon>
+    </None>
+    <None Include="Report\DataSetstdsched.xsc">
+      <DependentUpon>DataSetstdsched.xsd</DependentUpon>
+    </None>
+    <None Include="Report\DataSetstdsched.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetstdsched.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="Report\DataSetstdsched.xss">
+      <DependentUpon>DataSetstdsched.xsd</DependentUpon>
+    </None>
+    <None Include="Resources\icons8-services-90.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-hamburger-button-100.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\dashboard.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\image-removebg-preview_enhanced.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\noun-username-1081856.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\menu.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\image %282%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\3840.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\3840 %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\burger.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\registration %282%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\schedule %282%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\menu2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\registration2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\calendar-deadline-date.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\calendar %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\calendar %282%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\list.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\attendance.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\group.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\grade1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\stdgrade.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bar-chart.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\support.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\settings.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\settings %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\setting.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\setting1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\support %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\calendar %283%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\user.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\padlock.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\IMG_9019 %283%29.JPG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\image %283%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\image %283%291.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="ElementaryForms\" />
+    <Folder Include="Forms\" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-trash-90.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\archive %281%29.png" />
+    <None Include="Resources\edit.png" />
+    <None Include="Resources\folder %281%29.png" />
+    <None Include="Resources\close %284%29.png" />
+    <None Include="Resources\close %282%29.png" />
+    <None Include="Resources\close %281%29.png" />
+    <None Include="Resources\close.png" />
+    <None Include="Resources\profile.png" />
+    <None Include="Resources\power1.png" />
+    <None Include="Resources\power.png" />
+    <None Include="Resources\user-avatar.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('packages\Microsoft.SqlServer.Types.160.1000.6\build\net462\Microsoft.SqlServer.Types.props')" Text="$([System.String]::Format('$(ErrorText)', 'packages\Microsoft.SqlServer.Types.160.1000.6\build\net462\Microsoft.SqlServer.Types.props'))" />
+  </Target>
+</Project>
